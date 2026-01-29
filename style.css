@@ -1,0 +1,26 @@
+#calculator {
+    width: 200px;
+}
+
+#display {
+    background-color: #ffbd66;
+    color: whihte;
+    text-align: right;
+    padding: 10px;
+    font-size: 24px;
+}
+
+#buttons {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+button {
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+}
+
+.empty {
+    visibility: hidden;
+}
