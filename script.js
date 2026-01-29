@@ -74,14 +74,14 @@ equalsButton.addEventListener("click", function(){
     secondNumber = display.textContent;
     let result = operate(currentOperator, Number(firstNumber), Number(secondNumber));
 
-    if (result.toString().length > 10) {
+    if (typeof result === "number" && result.toString().length > 10) {
         result = Number(result.toFixed(5));
     }
 
     display.textContent = result;
     justCalculated = true;
     currentOperator = null;
-})
+});
 
 const clearButton = document.querySelector("#clear");
 
